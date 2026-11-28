@@ -48,7 +48,9 @@ public final class Registry {
             new AppDef("quant-pro", "智能量化系统", QODER_ROOT.resolve("quant-pro").toString(),
                     "run.sh", "stop.sh", 8102, QODER_ROOT.resolve("quant-pro/logs").toString()),
             new AppDef("mini-writer", "写作 Agent", QODER_ROOT.resolve("mini-writer").toString(),
-                    "run.sh", "stop.sh", 8081, QODER_ROOT.resolve("mini-writer/logs").toString())
+                    "run.sh", "stop.sh", 8081, QODER_ROOT.resolve("mini-writer/logs").toString()),
+            new AppDef("code-agent", "编码 Agent", QODER_ROOT.resolve("code-agent").toString(),
+                    "run.sh", "stop.sh", 8104, QODER_ROOT.resolve("code-agent/logs").toString())
     );
 
     public static final List<MwDef> MIDDLEWARE = List.of(

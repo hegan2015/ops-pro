@@ -232,7 +232,7 @@ function renderOverview(animate) {
   const delay = i => animate ? `animation-delay:${i * 60}ms` : "";
   const html = `
     <div class="stat-grid">
-      ${statCard("i-apps", "var(--grad-brand)", "rgba(34,211,238,.14)", appRun, `/ ${S.apps.length}`, "运行中应用", "claim / cs / ride / payment / yiwu / quant / mini-writer", 0, animate)}
+      ${statCard("i-apps", "var(--grad-brand)", "rgba(34,211,238,.14)", appRun, `/ ${S.apps.length}`, "运行中应用", "claim / cs / ride / payment / yiwu / quant / mini-writer / code-agent", 0, animate)}
       ${statCard("i-layers", "var(--grad-indigo)", "rgba(129,140,248,.14)", mwRun, `/ ${S.mw.length}`, "运行中中间件", d.available ? "Docker Compose 统一管理" : "等待 Docker 环境就绪", 60, animate)}
       ${statCard("i-container", d.available ? "var(--grad-green)" : "var(--grad-amber)", d.available ? "rgba(52,211,153,.14)" : "rgba(251,191,36,.14)", d.available ? "就绪" : "缺失", "", "Docker 环境", d.available ? `引擎 ${d.version}` : (d.installed ? "请启动 Docker Desktop" : "未安装，见下方指引"), 120, animate)}
       ${statCard("i-shield", "var(--grad-red)", "rgba(248,113,113,.12)", todayOps, "条", "今日操作审计", `全部记录 ${S.audit.length} 条 · 持久化保存`, 180, animate)}
@@ -287,9 +287,9 @@ function renderOverview(animate) {
 }
 
 /* ---------- 应用管理 ---------- */
-const APP_ICON = { "claim-pro": "i-shield", "cs-pro": "i-terminal", "ride-pro": "i-flow", "payment-pro": "i-db", "yiwu-pro": "i-drive", "mini-writer": "i-layers" };
+const APP_ICON = { "claim-pro": "i-shield", "cs-pro": "i-terminal", "ride-pro": "i-flow", "payment-pro": "i-db", "yiwu-pro": "i-drive", "mini-writer": "i-layers", "code-agent": "i-terminal" };
 const APP_COLOR = { "claim-pro": "#22d3ee", "cs-pro": "#e879f9", "ride-pro": "#34d399",
-  "payment-pro": "#fbbf24", "yiwu-pro": "#818cf8", "quant-pro": "#a78bfa", "mini-writer": "#fb7185" };
+  "payment-pro": "#fbbf24", "yiwu-pro": "#818cf8", "quant-pro": "#a78bfa", "mini-writer": "#fb7185", "code-agent": "#2dd4bf" };
 
 function appDepChips(name) {
   const deps = [];
